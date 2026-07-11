@@ -1,12 +1,29 @@
-# JJ Codex
+<p align="center">
+  <img src="plugins/jj-codex/assets/jj-logo.svg" alt="jj logo" width="160">
+</p>
 
-![jj logo](plugins/jj-codex/assets/jj-logo.svg)
+<h1 align="center">JJ Codex</h1>
 
-**Practical Jujutsu version control guidance for Codex and Claude Code.**
+<p align="center"><strong>Practical Jujutsu version control guidance for Codex and Claude Code.</strong></p>
 
 JJ Codex packages the `jj-vcs` skill for coding agents that work with [Jujutsu (`jj`)](https://jj-vcs.github.io/jj/latest/). It treats `jj` as the source of truth in jj-managed repositories and gives operational guidance for everyday changes, stacked work, bookmarks, workspaces, Git interoperability, conflicts, automation, and operation-log recovery.
 
 **中文摘要：** JJ Codex 为 Codex 与 Claude Code 提供同一套 `jj-vcs` skill，帮助 coding agent 正确使用 Jujutsu 的 working-copy commit、change、bookmark 与 workspace 模型。
+
+## What it covers
+
+- Daily change workflows without importing Git's staging model into jj.
+- Stacked changes, bookmarks, workspaces, revsets, and safe history editing.
+- Git interoperability with clear boundaries between `jj` and raw `git` commands.
+- Conflict handling, sparse workspaces, configuration, and operation-log recovery.
+- Guardrails for destructive or externally visible operations such as rewrites and pushes.
+
+## Requirements
+
+- Codex with plugin support, or Claude Code with plugin support.
+- Jujutsu installed and available as `jj` when working with a repository.
+
+The plugin provides agent guidance only; it does not install Jujutsu or change repository configuration.
 
 ## Install
 
@@ -57,7 +74,7 @@ For Claude Code, add `.` as a marketplace and install `jj-codex@jj-codex` from t
 
 ## Compatibility
 
-The skill is currently verified against `jj 0.43.0`. Installed `jj help` output remains authoritative when another release differs. The plugin does not install Jujutsu itself.
+The skill is currently verified against `jj 0.43.0`. Installed `jj help` output remains authoritative when another release differs.
 
 ## License
 
