@@ -1,0 +1,39 @@
+{
+  "name": "jj-codex",
+  "version": "0.1.0",
+  "description": "Jujutsu version control guidance for coding agents, covering everyday changes, stacked work, Git interop, workspaces, conflicts, and recovery.",
+  "author": {
+    "name": "Junius Chen"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nshcr/jj-codex",
+  "repository": "https://github.com/nshcr/jj-codex",
+  "keywords": [
+    "codex",
+    "jj",
+    "jujutsu",
+    "version-control",
+    "git"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "JJ Codex",
+    "shortDescription": "Use Jujutsu safely and precisely.",
+    "longDescription": "Practical Jujutsu guidance for coding agents. It treats jj as the source of truth in jj-managed repositories and covers working-copy changes, stacked changes, bookmarks, workspaces, Git interoperability, conflicts, operation-log recovery, configuration, and safe automation.",
+    "developerName": "Junius Chen",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Developer Tools",
+      "Reasoning"
+    ],
+    "websiteURL": "https://github.com/nshcr/jj-codex",
+    "brandColor": "#4051B5",
+    "composerIcon": "./assets/jj-logo.svg",
+    "logo": "./assets/jj-logo.svg",
+    "defaultPrompt": [
+      "Use $jj-vcs to inspect this Jujutsu repository and make the requested change safely.",
+      "Use $jj-vcs to help me shape and publish this stack of jj changes.",
+      "Use $jj-vcs to diagnose and recover this Jujutsu repository state."
+    ]
+  }
+}

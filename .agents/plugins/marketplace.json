@@ -1,0 +1,20 @@
+{
+  "name": "jj-codex",
+  "interface": {
+    "displayName": "JJ Codex"
+  },
+  "plugins": [
+    {
+      "name": "jj-codex",
+      "source": {
+        "source": "local",
+        "path": "./plugins/jj-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

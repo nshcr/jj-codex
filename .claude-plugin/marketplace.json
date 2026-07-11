@@ -1,0 +1,25 @@
+{
+  "name": "jj-codex",
+  "owner": {
+    "name": "Junius Chen",
+    "url": "https://github.com/nshcr"
+  },
+  "metadata": {
+    "description": "Jujutsu version control guidance for coding agents.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "jj-codex",
+      "source": "./plugins/jj-codex",
+      "description": "Use Jujutsu safely for everyday changes, stacked work, Git interop, workspaces, conflicts, and recovery.",
+      "category": "development",
+      "keywords": [
+        "jj",
+        "jujutsu",
+        "version-control",
+        "git"
+      ]
+    }
+  ]
+}

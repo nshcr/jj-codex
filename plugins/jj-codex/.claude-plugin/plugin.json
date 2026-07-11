@@ -1,0 +1,19 @@
+{
+  "name": "jj-codex",
+  "displayName": "JJ Codex",
+  "version": "0.1.0",
+  "description": "Jujutsu version control guidance for coding agents, covering everyday changes, stacked work, Git interop, workspaces, conflicts, and recovery.",
+  "author": {
+    "name": "Junius Chen"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/nshcr/jj-codex",
+  "repository": "https://github.com/nshcr/jj-codex",
+  "keywords": [
+    "claude-code",
+    "jj",
+    "jujutsu",
+    "version-control",
+    "git"
+  ]
+}

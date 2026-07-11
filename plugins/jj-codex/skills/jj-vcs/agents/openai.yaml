@@ -1,0 +1,6 @@
+interface:
+  display_name: "JJ VCS"
+  short_description: "Use Jujutsu safely and precisely."
+  default_prompt: "Use $jj-vcs to inspect this Jujutsu repository and carry out the requested version-control work safely."
+policy:
+  allow_implicit_invocation: true
