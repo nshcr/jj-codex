@@ -1,7 +1,7 @@
 {
   "name": "jj-codex",
   "displayName": "JJ Codex",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Jujutsu version control guidance for coding agents, covering everyday changes, stacked work, tracked tags, Git interop, workspaces, conflicts, and recovery.",
   "author": {
     "name": "Junius Chen"
