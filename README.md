@@ -6,14 +6,14 @@
 
 <p align="center"><strong>Practical Jujutsu version control guidance for Codex and Claude Code.</strong></p>
 
-JJ Codex packages the `jj-vcs` skill for coding agents that work with [Jujutsu (`jj`)](https://jj-vcs.github.io/jj/latest/). It treats `jj` as the source of truth in jj-managed repositories and gives operational guidance for everyday changes, stacked work, bookmarks, workspaces, Git interoperability, conflicts, automation, and operation-log recovery.
+JJ Codex packages the `jj-vcs` skill for coding agents that work with [Jujutsu (`jj`)](https://jj-vcs.github.io/jj/latest/). It treats `jj` as the source of truth in jj-managed repositories and gives operational guidance for everyday changes, stacked work, bookmarks, tracked tags, workspaces, Git interoperability, conflicts, automation, and operation-log recovery.
 
-**中文摘要：** JJ Codex 为 Codex 与 Claude Code 提供同一套 `jj-vcs` skill，帮助 coding agent 正确使用 Jujutsu 的 working-copy commit、change、bookmark 与 workspace 模型。
+**中文摘要：** JJ Codex 为 Codex 与 Claude Code 提供同一套 `jj-vcs` skill，帮助 coding agent 正确使用 Jujutsu 的 working-copy commit、change、bookmark、tracked tag 与 workspace 模型。
 
 ## What it covers
 
 - Daily change workflows without importing Git's staging model into jj.
-- Stacked changes, bookmarks, workspaces, revsets, and safe history editing.
+- Stacked changes, bookmarks, tracked tags, workspaces, revsets, and safe history editing.
 - Git interoperability with clear boundaries between `jj` and raw `git` commands.
 - Conflict handling, sparse workspaces, configuration, and operation-log recovery.
 - Guardrails for destructive or externally visible operations such as rewrites and pushes.

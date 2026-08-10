@@ -1,7 +1,7 @@
 {
   "name": "jj-codex",
   "version": "0.1.0",
-  "description": "Jujutsu version control guidance for coding agents, covering everyday changes, stacked work, Git interop, workspaces, conflicts, and recovery.",
+  "description": "Jujutsu version control guidance for coding agents, covering everyday changes, stacked work, tracked tags, Git interop, workspaces, conflicts, and recovery.",
   "author": {
     "name": "Junius Chen"
   },
@@ -19,7 +19,7 @@
   "interface": {
     "displayName": "JJ Codex",
     "shortDescription": "Use Jujutsu safely and precisely.",
-    "longDescription": "Practical Jujutsu guidance for coding agents. It treats jj as the source of truth in jj-managed repositories and covers working-copy changes, stacked changes, bookmarks, workspaces, Git interoperability, conflicts, operation-log recovery, configuration, and safe automation.",
+    "longDescription": "Practical Jujutsu guidance for coding agents. It treats jj as the source of truth in jj-managed repositories and covers working-copy changes, stacked changes, bookmarks, tracked tags, workspaces, Git interoperability, conflicts, operation-log recovery, configuration, and safe automation.",
     "developerName": "Junius Chen",
     "category": "Developer Tools",
     "capabilities": [
